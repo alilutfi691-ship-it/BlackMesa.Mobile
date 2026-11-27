@@ -1,0 +1,28 @@
+Black Mesa Mobile
+
+An experimental native Android porting project for Black Mesa (2012), based on the Source Engine.
+
+Project Goals
+
+- Native Android support without Windows emulation.
+- Primary target: ARMv7 ("armeabi-v7a").
+- Optional ARM64 ("arm64-v8a") support.
+- OpenGL ES rendering.
+- Android touchscreen controls.
+- Standalone Android launcher.
+
+Build System
+
+- Java
+- C/C++
+- Android Gradle Plugin
+- Android NDK
+- GitHub Actions
+
+Game Files
+
+Black Mesa game files are not included. Users must provide their own legally obtained game files.
+
+Status
+
+Experimental. Successful compilation and gameplay compatibility have not yet been verified.
